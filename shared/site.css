@@ -16,37 +16,6 @@
   --font-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
   --font-body: "Literata", Georgia, "Times New Roman", serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #262320;
-    --paper: #302C28;
-    --ink: #D9D2C8;
-    --muted: #ADA69C;
-    --line: #4A453F;
-    --thread: #B8AD9A;
-    --on-ink: #262320;
-    --blue: #a5dbec;
-    --green: #b8d2b2;
-    --orange: #f7dcba;
-    --pink: #f5b1ae;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #262320;
-  --paper: #302C28;
-  --ink: #D9D2C8;
-  --muted: #ADA69C;
-  --line: #4A453F;
-  --thread: #B8AD9A;
-  --on-ink: #262320;
-  --blue: #a5dbec;
-  --green: #b8d2b2;
-  --orange: #f7dcba;
-  --pink: #f5b1ae;
-  color-scheme: dark;
-}
-
 *, *::before, *::after { box-sizing: border-box; }
 body {
   position: relative;
@@ -286,9 +255,6 @@ body.is-prompt .gate[data-g="0"], body.is-prompt .gate[data-g="0"] .step[data-s=
 
 .matrix-wrap { position: relative; width: 100%; max-width: 26rem; margin-inline: auto; }
 .matrix { width: 100%; height: auto; display: block; border-radius: 6px; }
-/* The drawing has black arrows, so in dark mode it sits on a white card */
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .matrix { background: #fff; } }
-:root[data-theme="dark"] .matrix { background: #fff; }
 /* Four tap targets laid over the colored corners of the drawing */
 .quad { position: absolute; display: flex; align-items: center; justify-content: center; padding: 0; font: inherit; border: 0; background: transparent; cursor: pointer; border-radius: 2px; -webkit-tap-highlight-color: transparent; }
 .quad-blue   { left: 4.4%;  top: 4.7%;  width: 44.6%; height: 44.2%; }
