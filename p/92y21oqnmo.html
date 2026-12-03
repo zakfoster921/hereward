@@ -25,7 +25,39 @@
 <script src="../shared/art.js?v=0965c7fe"></script>
 <script src="../shared/gates.js?v=7c7829a607979dfbfdc5b116cfd4917fd98437eef4754954f438c658"></script>
 <script>
-window.PROMPT = { n: 16, placeholder: true };
+window.PROMPT = {
+  "n": 16,
+  "name": "A Risk You Took",
+  "subject": "",
+  "g1": {
+    "title": "Free-Write",
+    "aim": "Bring a moment you stepped out on a limb into your quilt, however it turned out.",
+    "lead": "Choose a risk you took, big or small, loud or quiet. It may have worked out, or it may not have.",
+    "asks": [
+      "Where are you standing right before you do it?",
+      "What is your body doing in that moment?",
+      "What is the first thing that changes after?"
+    ],
+    "stuck": "If nothing arrives, list things you've done that would have felt impossible before. Stop when one stays with you."
+  },
+  "g1c": {
+    "intro": "Let's stand at the edge again. Start with the line below that feels most true.",
+    "starters": [
+      "What I was risking, really, was…",
+      "The part of me that says go is…",
+      "Having taken that risk, I know…"
+    ]
+  },
+  "g4": {
+    "exampleTop": "\"A diving board\" sits near Universal and Faint.",
+    "exampleBottom": "Adding \"the toes curled over the edge,\" for the charge \"I'd already decided before I looked down,\" moves it toward Strong or Personal.",
+    "collapse": true
+  },
+  "closing": {
+    "line": "Add your risk to your quilt.",
+    "guide": "Let one seam be a little bolder than feels comfortable."
+  }
+};
 </script>
 <script>window.QA.mode = 'prompt'; window.QA.G = window.QA.buildGates(window.PROMPT);</script>
 <script src="../shared/engine.js?v=a8e0aa9a"></script>

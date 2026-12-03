@@ -25,7 +25,39 @@
 <script src="../shared/art.js?v=0965c7fe"></script>
 <script src="../shared/gates.js?v=7c7829a607979dfbfdc5b116cfd4917fd98437eef4754954f438c658"></script>
 <script>
-window.PROMPT = { n: 23, placeholder: true };
+window.PROMPT = {
+  "n": 23,
+  "name": "A Lesson Learned",
+  "subject": "",
+  "g1": {
+    "title": "Free-Write",
+    "aim": "Think of someone who showed you something true, and add that insight to your quilt.",
+    "lead": "Choose someone who showed you something important. It might be a teacher, a relative, or a stranger you only crossed paths with once. What they showed you can be big or small.",
+    "asks": [
+      "What did they do or say that you can still picture?",
+      "How did you understand the lesson at the time?",
+      "How do you feel about them now?"
+    ],
+    "stuck": "If nothing arrives, list the people who taught you something, on purpose or not. Stop when one stays with you."
+  },
+  "g1c": {
+    "intro": "Let's look at what they actually handed you. Start with the line below that grabs you first.",
+    "starters": [
+      "Because of them, I notice…",
+      "What I didn't expect them to show me was…",
+      "I still use what they showed me when…"
+    ]
+  },
+  "g4": {
+    "exampleTop": "\"A pair of hands\" sits near Universal and Faint.",
+    "exampleBottom": "Adding \"the thumb pressing the stitch flat,\" for the charge \"I learned to slow down by watching,\" moves it toward Strong or Personal.",
+    "collapse": true
+  },
+  "closing": {
+    "line": "Add what they showed you to your quilt.",
+    "guide": "Stay with whichever you reach for first: the person, the moment, or what it left in you."
+  }
+};
 </script>
 <script>window.QA.mode = 'prompt'; window.QA.G = window.QA.buildGates(window.PROMPT);</script>
 <script src="../shared/engine.js?v=a8e0aa9a"></script>

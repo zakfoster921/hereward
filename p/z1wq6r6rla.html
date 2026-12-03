@@ -25,7 +25,39 @@
 <script src="../shared/art.js?v=0965c7fe"></script>
 <script src="../shared/gates.js?v=7c7829a607979dfbfdc5b116cfd4917fd98437eef4754954f438c658"></script>
 <script>
-window.PROMPT = { n: 13, placeholder: true };
+window.PROMPT = {
+  "n": 13,
+  "name": "A Role You've Lived",
+  "subject": "",
+  "g1": {
+    "title": "Free-Write",
+    "aim": "Choose a role you've lived and give it a place in your quilt.",
+    "lead": "Choose a role you've lived or are living: a job, a place in your family, a part you play among friends, something you were handed or took on. It can be one you chose or one that chose you.",
+    "asks": [
+      "What does this role ask you to carry?",
+      "When do you feel most like yourself in it, and when least?",
+      "What does it look like from the outside, and what’s different from the inside?"
+    ],
+    "stuck": "If nothing arrives, list the roles you've had, formal or not, starting with the one you've held longest. Stop when one clicks."
+  },
+  "g1c": {
+    "intro": "Let's look under the name of the role. Start with the line below that pulls at you most.",
+    "starters": [
+      "People assume this role means…",
+      "What the role never lets me…",
+      "When I set it down, I…"
+    ]
+  },
+  "g4": {
+    "exampleTop": "\"A ring of keys\" sits near Universal and Faint.",
+    "exampleBottom": "Adding \"the one worn smooth by my thumb,\" for the charge \"the job nobody else remembers is mine,\" moves it toward Strong or Personal.",
+    "collapse": true
+  },
+  "closing": {
+    "line": "Add what you found beneath that role to your quilt.",
+    "guide": "It’s fine if it doesn’t match what you pictured. Let it surprise you."
+  }
+};
 </script>
 <script>window.QA.mode = 'prompt'; window.QA.G = window.QA.buildGates(window.PROMPT);</script>
 <script src="../shared/engine.js?v=a8e0aa9a"></script>

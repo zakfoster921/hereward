@@ -25,7 +25,39 @@
 <script src="../shared/art.js?v=0965c7fe"></script>
 <script src="../shared/gates.js?v=7c7829a607979dfbfdc5b116cfd4917fd98437eef4754954f438c658"></script>
 <script>
-window.PROMPT = { n: 15, placeholder: true };
+window.PROMPT = {
+  "n": 15,
+  "name": "Something Inherited",
+  "subject": "",
+  "g1": {
+    "title": "Free-Write",
+    "aim": "Name something that was handed down to you without being wrapped, and carry it into your quilt.",
+    "lead": "Choose something you inherited that you can't hold: a habit, a laugh, a way of seeing, a worry, a skill. It can come from family, from whoever raised you, or from where you grew up.",
+    "asks": [
+      "Who did you first see do it?",
+      "Where do you catch it in yourself?",
+      "What does it feel like in your body when it shows up?"
+    ],
+    "stuck": "If nothing arrives, start by listing habits you share with the people you came from. Stop when one stays with you."
+  },
+  "g1c": {
+    "intro": "Let's trace where it came from. Start with the line below that feels the most opening.",
+    "starters": [
+      "This is part of me without anyone ever saying…",
+      "Having this makes me someone who…",
+      "The part of it I'd keep, or set down, is…"
+    ]
+  },
+  "g4": {
+    "exampleTop": "\"Two people laughing\" sits near Universal and Faint.",
+    "exampleBottom": "Adding \"a wrinkled nose,\" for the charge \"laugh so hard we snort\" moves it toward Strong or Personal.",
+    "collapse": true
+  },
+  "closing": {
+    "line": "Add what you inherited to your quilt.",
+    "guide": "Choose colors that feel like where it came from."
+  }
+};
 </script>
 <script>window.QA.mode = 'prompt'; window.QA.G = window.QA.buildGates(window.PROMPT);</script>
 <script src="../shared/engine.js?v=a8e0aa9a"></script>
