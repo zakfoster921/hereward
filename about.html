@@ -66,6 +66,15 @@ body { background: #E8DED0; padding-bottom: 0; }
 .about a.text:hover { text-decoration-style: solid; }
 .about .small { font-size: 0.95rem; color: var(--muted); }
 .about .btn-link .bn { font-weight: 700; }
+.about .hd + .faq { margin-top: -0.7rem; }
+.about .faq { display: flex; flex-direction: column; }
+.about .faq details { border-bottom: 1px solid var(--line); padding: 0.7rem 0; }
+.about .faq details:first-child { border-top: 1px solid var(--line); }
+.about .faq summary { cursor: pointer; font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; line-height: 1.3; list-style: none; display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
+.about .faq summary::-webkit-details-marker { display: none; }
+.about .faq summary::after { content: "+"; font-weight: 400; font-size: 1.3rem; line-height: 1; }
+.about .faq details[open] summary::after { content: "\2212"; }
+.about .faq details p { margin: 0.6rem 0 0.1rem; }
 .about #drops { font-style: italic; }
 .about .sign { margin-top: 1rem; }
 .about .sig { display: block; width: 4.5rem; height: auto; margin-top: 0.75rem; }
@@ -162,6 +171,15 @@ body { background: #E8DED0; padding-bottom: 0; }
     <li><a class="text" href="index.html?p=997v65md98&amp;n=test">Try it on the site.</a> It walks you through step by step.</li>
     <li><a class="text" href="sample-prompt.pdf">Open the PDF.</a> The very same prompt, laid out so you can see it all together at once.</li>
   </ul>
+
+  <div class="hd"><h2>Common questions</h2><svg class="h-line" viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M5 8 C42 5 78 11 112 7 S172 9 195 8"/></svg></div>
+  <div class="faq">
+    <details><summary>How do I sign up?</summary><p><span class="brand">HEREWARD</span> lives inside the QUILTY NOOK, so you join the NOOK. It&rsquo;s $10 a month and includes <span class="brand">HEREWARD</span>, the monthly workshops, and our sewing circles. <a class="text" href="https://www.zakfoster.com/nook-main" target="_blank" rel="noopener">Join here.</a></p></details>
+    <details><summary>When does it start, and how often do prompts come?</summary><p>The first prompt drops Friday, January 1, 2027. A new one arrives every two weeks, 24 in all.</p></details>
+    <details><summary>Do I make 24 blocks or one quilt?</summary><p>One quilt all year. Each prompt adds something to it, and how you build it is up to you. Blocks sewn together and pieces appliqu&eacute;d onto a whole cloth both work. I&rsquo;ll be appliqu&eacute;ing mine.</p></details>
+    <details><summary>Can I try it before I join?</summary><p>Yes. The sample prompt above works just like a real one. <a class="text" href="index.html?p=997v65md98&amp;n=test" target="_blank" rel="noopener">Try it on the site</a> or <a class="text" href="sample-prompt.pdf" target="_blank" rel="noopener">open the PDF</a>.</p></details>
+    <details><summary>Do I have to share what I write?</summary><p>No. Nothing you write needs to be shared or polished. It just needs to be true.</p></details>
+  </div>
 
   <div class="hd"><h2>Any questions?</h2><svg class="h-line" viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M5 8 C42 5 78 11 112 7 S172 9 195 8"/></svg></div>
   <p>Wondering if <span class="brand">HEREWARD</span> is right for you? <a class="text" href="mailto:zak@zakfoster.com?subject=Question%20about%20HEREWARD">Send me a note.</a> I read every email myself.</p>
