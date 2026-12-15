@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&family=Solitreo&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&family=Solitreo&display=swap">
 <link rel="stylesheet" href="shared/site.css?v=ace46d94">
 <style>
 body { background: #E8DED0; padding-bottom: 0; }
@@ -24,9 +24,14 @@ body { background: #E8DED0; padding-bottom: 0; }
 .about .hd { width: fit-content; max-width: 100%; }
 .about .h-line { display: block; width: 100%; height: 0.8rem; margin: 0.15rem 0 0; overflow: visible; }
 .about .h-line path { fill: none; stroke: currentColor; stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.about { font-family: "Space Grotesk", system-ui, sans-serif; font-size: 1.1875rem; line-height: 1.6; }
+.about .hd h2::after, .about .tag::before, .about .tag::after { content: ""; display: inline-block; width: 0.7em; height: 0.7em; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpolygon points='12,1.5 15,9 23,9.6 16.9,14.8 18.9,22.5 12,18.3 5.1,22.5 7.1,14.8 1,9.6 9,9' fill='%23F2C230' stroke='%231F1E1D' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat; vertical-align: 0.02em; }
+.about .hd h2::after { margin-left: 0.45rem; }
+.about .tag::before { margin-right: 0.6rem; } .about .tag::after { margin-left: 0.6rem; }
+.about h2.closing::before { content: ""; display: block; width: 3.6rem; height: 1.2rem; margin: 0 auto 0.7rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 24'%3E%3Cg fill='%23F2C230' stroke='%231F1E1D' stroke-width='1.2' stroke-linejoin='round'%3E%3Cpolygon points='12,1.5 15,9 23,9.6 16.9,14.8 18.9,22.5 12,18.3 5.1,22.5 7.1,14.8 1,9.6 9,9'/%3E%3Cpolygon transform='translate(24 0)' points='12,1.5 15,9 23,9.6 16.9,14.8 18.9,22.5 12,18.3 5.1,22.5 7.1,14.8 1,9.6 9,9'/%3E%3Cpolygon transform='translate(48 0)' points='12,1.5 15,9 23,9.6 16.9,14.8 18.9,22.5 12,18.3 5.1,22.5 7.1,14.8 1,9.6 9,9'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat; }
 .about .tag { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.25; text-align: center; margin: 0 0 2.5rem; text-wrap: balance; }
 .about h2 { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; line-height: 1.2; margin: 1.25rem 0 0; }
-.about p, .about li { margin: 0; font-weight: 300; }
+.about p, .about li { margin: 0; font-weight: 400; }
 .about strong { font-weight: 700; }
 .about .lead-in { margin-bottom: -1rem; }
 .about .ul { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.25em; }
@@ -43,7 +48,7 @@ body { background: #E8DED0; padding-bottom: 0; }
 .about .strip li { height: 6.25rem; padding: 0 1.25rem; display: flex; flex-direction: column; justify-content: center; gap: 0.3rem; }
 .about .strip .n { font-size: 0.7rem; letter-spacing: 0.08em; color: var(--muted); }
 .about .strip .t { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; line-height: 1.2; }
-.about .strip .l { font-size: 1.125rem; line-height: 1.35; font-weight: 300; }
+.about .strip .l { font-size: 1.125rem; line-height: 1.35; font-weight: 400; }
 @keyframes strip-up {
   0.000%, 16.400% { transform: translateY(-0.0000%); }
   20.000%, 36.400% { transform: translateY(-16.6667%); }
@@ -65,6 +70,7 @@ body { background: #E8DED0; padding-bottom: 0; }
 .about a.text { color: var(--ink); text-decoration: underline; text-decoration-style: dashed; text-underline-offset: 0.2em; }
 .about a.text:hover { text-decoration-style: solid; }
 .about .small { font-size: 0.95rem; color: var(--muted); }
+.about .price { font-size: 0.85rem; }
 .about .btn-link .bn { font-weight: 700; }
 .about .hd + .faq { margin-top: -0.7rem; }
 .about .faq { display: flex; flex-direction: column; }
@@ -156,7 +162,7 @@ body { background: #E8DED0; padding-bottom: 0; }
 
   <div class="hd"><h2>You’ll be in good company</h2><svg class="h-line" viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 7 C36 11 70 4 106 8 S166 11 197 6"/></svg></div>
   <p><span class="brand">HEREWARD</span> happens inside the QUILTY NOOK, our international community of makers pushing themselves to make work that is true to their own voice.</p>
-  <p class="lead-in"><span class="ul">For $10 USD a month you get:</span></p>
+  <p class="lead-in"><span class="ul">Your first 3 days are free, then $10 USD a month gets you:</span></p>
   <ul>
     <li>Access to the entire <span class="brand">HEREWARD</span> quilt-along</li>
     <li><strong>PLUS:</strong> A monthly workshop with a guest instructor</li>
@@ -174,7 +180,7 @@ body { background: #E8DED0; padding-bottom: 0; }
 
   <div class="hd"><h2>Common questions</h2><svg class="h-line" viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M5 8 C42 5 78 11 112 7 S172 9 195 8"/></svg></div>
   <div class="faq">
-    <details><summary>How do I sign up?</summary><p><span class="brand">HEREWARD</span> lives inside the QUILTY NOOK, so you join the NOOK. It&rsquo;s $10 a month and includes <span class="brand">HEREWARD</span>, the monthly workshops, and our sewing circles. <a class="text" href="https://www.zakfoster.com/nook-main" target="_blank" rel="noopener">Join here.</a></p></details>
+    <details><summary>How do I sign up?</summary><p><span class="brand">HEREWARD</span> lives inside the QUILTY NOOK, so you join the NOOK. Your first 3 days are free, then it&rsquo;s $10 a month, cancel anytime. It includes <span class="brand">HEREWARD</span>, the monthly workshops, and our sewing circles. <a class="text" href="https://www.zakfoster.com/nook-main" target="_blank" rel="noopener">Join here.</a></p></details>
     <details><summary>When does it start, and how often do prompts come?</summary><p>The first prompt drops Friday, January 1, 2027. A new one arrives every two weeks, 24 in all.</p></details>
     <details><summary>Do I make 24 blocks or one quilt?</summary><p>One quilt all year. Each prompt adds something to it, and how you build it is up to you. Blocks sewn together and pieces appliqu&eacute;d onto a whole cloth both work. I&rsquo;ll be appliqu&eacute;ing mine.</p></details>
     <details><summary>What materials do I need?</summary><p>Use what you already love to work with: your favorite fabrics, plus any notions or supplies you usually reach for. Every prompt works with whatever you have on hand. You can hand sew or machine sew, whichever you prefer.</p></details>
@@ -189,6 +195,7 @@ body { background: #E8DED0; padding-bottom: 0; }
 
   <div class="cta">
     <a class="btn-link" href="https://www.zakfoster.com/nook-main">Join the <b class="bn">QUILTY NOOK</b></a>
+    <p class="small price">3 days free, then $10 a month &middot; cancel anytime</p>
     <div class="count" id="count" role="timer" aria-label="Time until the first prompt drops"><div><b data-u="d">--</b><span>days</span></div><div><b data-u="h">--</b><span>hours</span></div><div><b data-u="m">--</b><span>min</span></div><div><b data-u="s">--</b><span>sec</span></div></div>
     <p class="small" id="drops">The first prompt drops January 1, 2027.</p>
   </div>
