@@ -331,11 +331,11 @@ table.sense-chart { width: 100%; border-collapse: collapse; table-layout: fixed;
 .cue:hover { color: var(--ink); }
 .cue:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .cue-icon { display: inline-flex; animation: nudge 2.4s ease-in-out infinite; }
-.cue svg { height: 1.7rem; width: auto; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.cue svg { height: 1.45rem; width: auto; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .cue.up svg { transform: rotate(180deg); }
-@media (hover: hover) and (pointer: fine) { .cue svg { height: 2.8rem; } }
+@media (hover: hover) and (pointer: fine) { .cue svg { height: 2.2rem; } }
 /* On touch screens the continue chevron stays anchored at the bottom of the screen */
-@media (hover: none) and (pointer: coarse) {
+@media all {
   .go:not([hidden]) { position: fixed; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom, 0px) + 0.6rem); margin: 0; display: flex; justify-content: center; z-index: 20; pointer-events: none; }
   .go .cue { width: auto; min-width: 5rem; pointer-events: auto; }
 }
