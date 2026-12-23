@@ -334,6 +334,11 @@ table.sense-chart { width: 100%; border-collapse: collapse; table-layout: fixed;
 .cue svg { height: 1.7rem; width: auto; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .cue.up svg { transform: rotate(180deg); }
 @media (hover: hover) and (pointer: fine) { .cue svg { height: 2.8rem; } }
+/* On touch screens the continue chevron stays anchored at the bottom of the screen */
+@media (hover: none) and (pointer: coarse) {
+  .go:not([hidden]) { position: fixed; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom, 0px) + 0.6rem); margin: 0; display: flex; justify-content: center; z-index: 20; pointer-events: none; }
+  .go .cue { width: auto; min-width: 5rem; pointer-events: auto; }
+}
 @keyframes nudge {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(var(--nudge)); }
