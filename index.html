@@ -45,7 +45,7 @@
   QA.mode = 'landing';
   var nn = /^[0-9]{1,2}$/.test(n) ? parseInt(n, 10) : 0;
   var tag = document.getElementById('title-tag');
-  if (ok && nn >= 1) { tag.textContent = 'Prompt ' + nn; tag.hidden = false; }
+  if (ok && nn >= 1) { tag.textContent = 'Start Prompt ' + nn; tag.hidden = false; }
   else if (ok && n.toLowerCase() === 'test') { tag.textContent = 'SAMPLE PROMPT'; tag.hidden = false; }
   if (ok && (nn === 1 || n.toLowerCase() === 'test')) { var sk1 = document.getElementById('skip'); if (sk1) sk1.hidden = true; }
   var pl = document.getElementById('past');
