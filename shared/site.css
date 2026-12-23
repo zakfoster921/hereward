@@ -272,7 +272,7 @@ body.is-prompt .gate[data-g="0"], body.is-prompt .gate[data-g="0"] .step[data-s=
 .iconlist li { border-left: 3px solid var(--thread); padding-left: 1rem; }
 /* Gate 4 closing lines: plain notes under the list, not bullets */
 .gate p.g4-note { margin-top: 1.1rem; padding: 0.75rem 1rem; border: 1px solid var(--muted); border-radius: 0.3rem; font-family: var(--font-display); font-size: 1rem; line-height: 1.5; color: var(--muted); }
-.gate p.g4-done { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; line-height: 1.35; color: var(--ink); text-align: center; margin-top: 0.5rem; }
+.gate p.g4-done { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; line-height: 1.35; color: var(--ink); text-align: left; margin-top: 0.5rem; }
 .example-card { text-align: center; font-family: var(--font-display); line-height: 1.5; }
 .example-card p { margin: 0; }
 .example-card .ex-top { background: color-mix(in srgb, var(--thread) 16%, var(--bg)); padding: 1.1rem 1.1rem 1.2rem; }
@@ -654,3 +654,6 @@ body.aim-only .gate p.lead { font-size: 1.5rem; line-height: 1.3; margin-bottom:
 .alt.is-done .alt-aim { display: none; }
 .gate a.skiplink.swap-link { font-family: var(--font-display); font-weight: 400; font-style: italic; font-size: 1rem; color: var(--ink); text-decoration: none; border-bottom: 1px dashed var(--muted); padding: 0.1rem 0; }
 .gate a.skiplink.swap-link:hover { border-bottom-style: solid; color: var(--ink); }
+
+/* Fixed chevron must anchor to the screen: a finished entrance animation must not leave a containing block on the gate or step */
+.gate, .step { animation-fill-mode: backwards; }
