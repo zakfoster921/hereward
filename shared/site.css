@@ -333,6 +333,7 @@ table.sense-chart { width: 100%; border-collapse: collapse; table-layout: fixed;
 .cue-icon { display: inline-flex; animation: nudge 2.4s ease-in-out infinite; }
 .cue svg { height: 1.7rem; width: auto; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .cue.up svg { transform: rotate(180deg); }
+@media (hover: hover) and (pointer: fine) { .cue svg { height: 2.8rem; } }
 @keyframes nudge {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(var(--nudge)); }
