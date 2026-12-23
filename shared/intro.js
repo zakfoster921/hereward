@@ -43,7 +43,7 @@
         '<h3>Finding the Charge</h3>' +
         '<p>Writing\u2014like sewing\u2014helps us explore ideas because it <strong>slows us down</strong>.</p><p class="seq plain-in" data-t="1" hidden>It pulls our thoughts into a line, lets us follow a tangent, and keeps us with a moment a beat longer.</p>',
 
-        GATE_ART +
+        '<div class="gate-art-wrap"><img class="gate-art gate-logo" src="shared/gate-logo.png" alt="Two open gates"></div>' +
         '<h3>The four gates</h3>' +
         '<div class="swap-stack">' +
         '<p data-t="0" data-swap>To find your charge, every prompt takes you through the same <strong>four gates</strong>, with <strong>new questions</strong> each time.</p>' +
