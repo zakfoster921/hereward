@@ -30,7 +30,7 @@
         '<div class="asklist" data-t="1" hidden><ul>' + lis + '</ul></div>' +
         '<div data-t="' + n + '" hidden>' +
         '<div class="seq" style="--d:0.5s">' +
-        stuck("s-g1a", a.stuck + (a.aim ? '<span class="skip-prompt"><a href="../alternates.html" class="skiplink" target="_blank" rel="noopener">Want to skip this prompt?</a></span>' : '')) +
+        (a.aim ? '<div class="stuck"><a href="../alternates.html" class="skiplink swap-link" target="_blank" rel="noopener">Rather choose another prompt?</a></div>' : stuck("s-g1a", a.stuck)) +
         '</div>' +
         '</div>' +
         '</div>'

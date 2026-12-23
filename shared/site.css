@@ -652,3 +652,5 @@ body.aim-only .gate p.lead { font-size: 1.5rem; line-height: 1.3; margin-bottom:
 .alt.is-done .alt-name::after { content: " \2713"; font-weight: 400; color: var(--muted); }
 .alt.is-done .alt-name, .alt.is-done .alt-aim, .alt.is-done .alt-body p, .alt.is-done .alt-body li { color: var(--muted); }
 .alt.is-done .alt-aim { display: none; }
+.gate a.skiplink.swap-link { font-family: var(--font-display); font-weight: 400; font-style: italic; font-size: 1rem; color: var(--ink); text-decoration: none; border-bottom: 1px dashed var(--muted); padding: 0.1rem 0; }
+.gate a.skiplink.swap-link:hover { border-bottom-style: solid; color: var(--ink); }
