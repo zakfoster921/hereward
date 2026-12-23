@@ -646,3 +646,4 @@ body.aim-only .gate p.lead { font-size: 1.5rem; line-height: 1.3; margin-bottom:
 .alt-done input { width: 1.2rem; height: 1.2rem; margin: 0; accent-color: var(--ink); cursor: pointer; }
 .alt.is-done .alt-name::after { content: " \2713"; font-weight: 400; color: var(--muted); }
 .alt.is-done .alt-name, .alt.is-done .alt-aim, .alt.is-done .alt-body p, .alt.is-done .alt-body li { color: var(--muted); }
+.alt.is-done .alt-aim { display: none; }
