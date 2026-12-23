@@ -662,3 +662,6 @@ body.aim-only .gate p.lead { font-size: 1.5rem; line-height: 1.3; margin-bottom:
 body::before, body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 60; background-size: 400px 400px; transform: translateZ(0); will-change: transform; }
 body::before { background-image: url("grain-dark.png"); mix-blend-mode: multiply; opacity: 0.1; }
 body::after { background-image: url("grain-light.png"); background-position: 170px 110px; mix-blend-mode: screen; opacity: 0.14; }
+
+/* Title screen: the hand-drawn gate logo, solid dark */
+.title .gate-art.gate-logo { opacity: 1; }

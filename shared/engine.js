@@ -35,7 +35,7 @@
   var fills = [].slice.call(gatesEl.querySelectorAll(".bar-fill"));
   var stage = MODE === "prompt" ? "flow" : "title", skipped = false;
   var titleEl = document.getElementById("title"), flowEl = document.getElementById("flow");
-  var titleArt = document.getElementById("title-art"); if (titleArt) titleArt.innerHTML = GATE_ART;
+  var titleArt = document.getElementById("title-art"); if (titleArt) titleArt.innerHTML = '<div class="gate-art-wrap"><img class="gate-art gate-logo" src="shared/gate-logo.png" alt="' + ((GATE_ART.match(/aria-label="([^"]*)"/) || [0, ""])[1]) + '"></div>';
   var rg = 0, rs = 1, rt = 0; // rt: how many taps of a step's smaller reveals (data-t) are done
 
   function label() {
