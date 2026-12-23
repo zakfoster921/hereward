@@ -626,3 +626,19 @@ body.aim-only .gate p.lead { font-size: 1.5rem; line-height: 1.3; margin-bottom:
 /* Title-screen note: "Tap anywhere" on touch screens, "Click anywhere or press space" where there is a mouse and keyboard */
 .t-desk { display: none; }
 @media (hover: hover) and (pointer: fine) { .t-touch { display: none; } .t-desk { display: inline; } }
+
+/* Alternate prompts page */
+.alts { max-width: 34rem; margin: 0 auto; padding: 3.5rem 1.5rem 3rem; }
+.alts h1 { font-family: var(--font-display); font-weight: 700; font-size: 2.3rem; line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 1.5rem; }
+.alt { border-top: 1px solid var(--line); }
+.alt:last-of-type { border-bottom: 1px solid var(--line); }
+.alt summary { list-style: none; cursor: pointer; padding: 1.1rem 0; }
+.alt summary::-webkit-details-marker { display: none; }
+.alt-name { display: block; font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; line-height: 1.25; color: var(--ink); }
+.alt-aim { display: block; margin-top: 0.35rem; font-size: 1rem; line-height: 1.5; color: var(--muted); }
+.alt summary:hover .alt-name { text-decoration: underline dashed; text-decoration-color: var(--muted); text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
+.alt summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.alt-body { padding: 0 0 1.4rem 1rem; border-left: 3px solid var(--ink); margin-bottom: 1.2rem; }
+.alt-body p { margin: 0 0 0.9rem; line-height: 1.6; }
+.alt-body ol { margin: 0; padding-left: 1.25rem; }
+.alt-body li { margin: 0 0 0.7rem; line-height: 1.6; }
