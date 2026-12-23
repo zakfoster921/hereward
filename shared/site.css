@@ -663,5 +663,3 @@ body::before, body::after { content: ""; position: fixed; inset: 0; pointer-even
 body::before { background-image: url("grain-dark.png"); mix-blend-mode: multiply; opacity: 0.1; }
 body::after { background-image: url("grain-light.png"); background-position: 170px 110px; mix-blend-mode: screen; opacity: 0.14; }
 
-/* Title screen: the hand-drawn gate logo, solid dark */
-.title .gate-art.gate-logo { opacity: 1; }
