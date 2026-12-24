@@ -669,3 +669,10 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .gate .refine-box { margin-top: 0.6rem; padding: 0.9rem 1rem; border: 1px solid var(--muted); border-radius: 0.3rem; }
 .gate .refine-box .refine-list { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.6rem; }
 .gate .refine-box .refine-list li::marker { color: var(--thread); }
+
+/* "What is HEREWARD?" screen: the header carries the wordmark, the overview line sits under it, the skip note sits apart at the bottom */
+.what-screen { position: relative; align-items: center; text-align: center; }
+.gate .what-h { display: flex; flex-wrap: nowrap; align-items: center; justify-content: center; gap: 0.5rem; margin: 0; font-size: min(1.75rem, 7vw); white-space: nowrap; }
+.what-word { display: block; width: min(9.5rem, 44vw); height: auto; flex: none; }
+.gate .what-sub { margin: 1.1rem 0 0; font-size: 1.3rem; color: var(--ink); }
+.gate .what-skip { position: absolute; left: 0; right: 0; bottom: 4.5rem; margin: 0; font-size: 0.95rem; color: var(--muted); }
