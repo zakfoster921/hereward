@@ -671,7 +671,7 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .gate .refine-box .refine-list li::marker { color: var(--thread); }
 
 /* "What is HEREWARD?" screen: the header carries the wordmark, the overview line sits under it, the skip note sits apart at the bottom */
-.what-screen { position: relative; align-items: center; text-align: center; }
+.what-screen { position: relative; align-items: center; text-align: center; padding-bottom: 15rem; box-sizing: border-box; }
 .gate .what-h { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; margin: 0; font-size: min(2.4rem, 10vw); }
 .gate .what-line { display: flex; align-items: center; gap: 0.6rem; }
 .what-word { display: block; width: min(15rem, 70vw); height: auto; flex: none; }
