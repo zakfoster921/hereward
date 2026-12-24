@@ -230,7 +230,7 @@
   }
 ];
 
-  var GATE3_THING = ["Which image in your writing holds your charge best? Sketch it or imagine it.", "Is there an object in your writing that holds your charge? Sketch it or picture it.", "Pick the object or image that feels most loaded. Draw it or hold it in your mind."], GATE3_FABRIC = ["Look through what you have. Which one feels like it can carry your charge? What about it: color, texture, pattern?", "Spread out some fabrics. Which one feels right for your charge? What is it about it?", "Handle your fabrics for a minute. Which one gets your attention, and why?"], GATE3_WORD = ["Choose a specific, personal word you wrote or that comes to mind. What makes this <em>your</em> word? How would you stitch it: what style, what size, what color?", "Pick a word from your writing that matters to you. How would it look in thread?", "Find a word that holds your charge. What size, color and style would you stitch it in?"], GATE3_STUCK = "<strong>Still no image?</strong> Go back to your writing and find the physical noun closest to the charge you underlined.<br><br><strong>Want to refine?</strong><ul><li><strong>Subtract:</strong> Remove everything that isn\u2019t essential.</li><li><strong>Squint:</strong> Squint and note the two or three biggest shapes.</li><li><strong>Good enough to start:</strong> Choose your fabric and trust the process to guide you.</li></ul>";
+  var GATE3_THING = ["Which image in your writing holds your charge best? Sketch it or imagine it.", "Is there an object in your writing that holds your charge? Sketch it or picture it.", "Pick the object or image that feels most loaded. Draw it or hold it in your mind."], GATE3_FABRIC = ["Look through what you have. Which one feels like it can carry your charge? What about it: color, texture, pattern?", "Spread out some fabrics. Which one feels right for your charge? What is it about it?", "Handle your fabrics for a minute. Which one gets your attention, and why?"], GATE3_WORD = ["Choose a specific, personal word you wrote or that comes to mind. What makes this <em>your</em> word? How would you stitch it: what style, what size, what color?", "Pick a word from your writing that matters to you. How would it look in thread?", "Find a word that holds your charge. What size, color and style would you stitch it in?"], GATE3_STUCK = "<strong>Still no image?</strong> Go back to your writing and find the physical noun closest to the charge you underlined.";
 
   function gate3h(P) {
     var n = (P && P.n) || 1, i = n - 1, L = 7; // seven full versions, then the shorter ones cycle
@@ -294,6 +294,7 @@
         '<ul class="iconlist">' + '<li class="seq" data-t="1" hidden style="--d:0s">' + g4pick(GATE4_PERSONAL, P, 1) + '</li>' + '<li class="seq" data-t="2" hidden style="--d:0s">' + g4pick(GATE4_STRONG, P, 3).replace('{link}', 'writing') + '</li>' + '</ul>' +
         '<p class="g4-done seq" data-t="3" hidden style="--d:0s">' + g4pick(GATE4_DONE, P, 1) + '</p>' +
         (P.g4.sizeNote ? '<p class="g4-note seq" data-t="3" hidden style="--d:0s">' + P.g4.sizeNote + '</p>' : '') +
+        '<details class="seq ex-fold" data-t="3" hidden style="--d:0.5s"><summary>Want to refine?</summary><div class="refine-box"><ul class="iconlist"><li><strong>Subtract:</strong> Remove everything that isn\u2019t essential.</li><li><strong>Squint:</strong> Squint and note the two or three biggest shapes.</li></ul></div></details>' +
         (P.g4.collapse ? '<details class="seq ex-fold" data-t="3" hidden style="--d:0.5s"><summary>Want to see an example?</summary>' : '<div class="seq" data-t="4" hidden style="--d:0s">') + '<div class="example-card"><div class="ex-top"><p>' + P.g4.exampleTop + '</p></div><div class="ex-bottom"><p>' + P.g4.exampleBottom + '</p></div></div>' + (P.g4.collapse ? '</details>' : '</div>') +
         '</div>'
       ]
@@ -305,7 +306,7 @@
       eyebrow: "All gates completed", name: "Time to sew!", closing: true, afterArt: (P.closing && P.closing.art && QA[P.closing.art]) || CLOSING_ART,
       steps: [
         '<p class="big">' + (P.closing && P.closing.line ? P.closing.line : 'Add your ' + P.subject + ' image to your quilt.') + '</p>' +
-        '<p class="closing-note">' + (P.closing && P.closing.note ? P.closing.note + ' ' : '') + (P.closing && P.closing.guide ? P.closing.guide : 'Keep your charge in mind as you sew, and look for chances to heighten the charge even more.') + '</p>'
+        '<p class="closing-note">' + (P.closing && P.closing.note ? P.closing.note + ' ' : '') + (P.closing && P.closing.guide ? P.closing.guide : 'Keep your charge in mind as you sew, and look for chances to heighten the charge even more.') + '<br><br><strong>Good enough to start:</strong> Choose your fabric and trust the process to guide you.</p>'
       ]
     };
   }
