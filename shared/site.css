@@ -659,7 +659,7 @@ body.aim-only .gate p.lead { font-size: 1.5rem; line-height: 1.3; margin-bottom:
 .gate, .step { animation-fill-mode: backwards; }
 
 /* Paper grain over everything: one pre-rendered tile of fine dark flecks and pale ones, laid over the page with plain transparency (no blend modes, which made Safari rescale the drawings while scrolling) */
-body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 60; background-image: url("grain.png"); background-size: 400px 400px; }
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 60; background-image: url("grain.png?v=2"); background-size: 400px 400px; }
 
 /* "Want more to work with?": the opened text sits in a thin-line box, like the Stuck hint */
 .gate .note.more .more-box { margin-top: 0.6rem; padding: 0.75rem 1rem 1rem; border: 1px solid var(--muted); border-radius: 0.3rem; text-align: left; }
