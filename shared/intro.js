@@ -82,7 +82,7 @@
         '</div>' +
         '</div>',
 
-        '<div class="facts-screen"><p class="begin-text seq" style="--d:0.2s">Let\u2019s begin</p></div>'
+        '<div class="facts-screen"><p class="begin-text seq" style="--d:0.2s"><span class="hl hl-now" style="--hd:0.7s;--hu:0.7s">Let\u2019s begin</span></p></div>'
       ]
     };
 })();
