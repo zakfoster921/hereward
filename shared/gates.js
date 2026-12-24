@@ -77,7 +77,7 @@
   var GATE2B = [
   {
     "h": "Follow where it points",
-    "p": "A detail is often a doorway to something larger. Let your mind follow it a little further.",
+    "p": "A detail is often a sign pointing to something larger. Let your mind follow it a little further.",
     "a": "Picture the detail you underlined as a <strong>signpost</strong>.",
     "q": "What is it pointing you toward?",
     "s": "Underneath this detail is\u2026"
@@ -112,7 +112,7 @@
   },
   {
     "h": "Where does it lead?",
-    "p": "A detail is often a doorway to something larger. Let your mind follow it a little further.",
+    "p": "A detail is often a sign pointing to something larger. Let your mind follow it a little further.",
     "a": "Picture it as a <strong>signpost</strong>.",
     "q": "What does it make you think of next?",
     "s": "Underneath this detail is\u2026"
