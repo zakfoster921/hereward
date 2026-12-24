@@ -129,7 +129,10 @@
     });
     fitTitle();
   }
-  window.addEventListener("resize", remeasure);
+  // Phones fire "resize" whenever the browser toolbar slides in or out while scrolling (only the height changes).
+  // Re-fitting then would resize the drawings mid-scroll, so only a change of width (rotation, window resize) re-fits.
+  var fitW = window.innerWidth;
+  window.addEventListener("resize", function () { if (window.innerWidth === fitW) return; fitW = window.innerWidth; remeasure(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(remeasure);
 
   var aimT = 0;
