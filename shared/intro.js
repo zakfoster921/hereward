@@ -17,7 +17,7 @@
       eyebrow: "", name: "", tag: "h1",
       steps: [
         '<div class="center-screen what-screen">' +
-        '<h3 class="what-h seq" style="--d:0.2s"><span>What is</span><span class="sr-only">HEREWARD</span>' + WHAT_WORD + '<span>?</span></h3>' +
+        '<h3 class="what-h seq" style="--d:0.2s"><span class="what-is">What is</span><span class="sr-only">HEREWARD</span><span class="what-line">' + WHAT_WORD + '<span>?</span></span></h3>' +
         '<p class="what-sub seq" style="--d:0.7s">a quick overview</p>' +
         '<p class="what-skip seq" style="--d:1.4s">You can skip this next time if you\u2019d like.</p>' +
         '</div>',
