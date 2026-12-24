@@ -667,4 +667,5 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 
 /* "Want to refine?" on Gate 4: tips in a thin-line box */
 .gate .refine-box { margin-top: 0.6rem; padding: 0.9rem 1rem; border: 1px solid var(--muted); border-radius: 0.3rem; }
-.gate .refine-box .iconlist { gap: 0.8rem; }
+.gate .refine-box .refine-list { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.6rem; }
+.gate .refine-box .refine-list li::marker { color: var(--thread); }

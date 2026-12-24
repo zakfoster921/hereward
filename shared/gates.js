@@ -294,7 +294,7 @@
         '<ul class="iconlist">' + '<li class="seq" data-t="1" hidden style="--d:0s">' + g4pick(GATE4_PERSONAL, P, 1) + '</li>' + '<li class="seq" data-t="2" hidden style="--d:0s">' + g4pick(GATE4_STRONG, P, 3).replace('{link}', 'writing') + '</li>' + '</ul>' +
         '<p class="g4-done seq" data-t="3" hidden style="--d:0s">' + g4pick(GATE4_DONE, P, 1) + '</p>' +
         (P.g4.sizeNote ? '<p class="g4-note seq" data-t="3" hidden style="--d:0s">' + P.g4.sizeNote + '</p>' : '') +
-        '<details class="seq ex-fold" data-t="3" hidden style="--d:0.5s"><summary>Want to refine?</summary><div class="refine-box"><ul class="iconlist"><li><strong>Subtract:</strong> Remove everything that isn\u2019t essential.</li><li><strong>Squint:</strong> Squint and note the two or three biggest shapes.</li></ul></div></details>' +
+        '<details class="seq ex-fold" data-t="3" hidden style="--d:0.5s"><summary>Want to refine?</summary><div class="refine-box"><ul class="refine-list"><li><strong>Subtract:</strong> Remove everything that isn\u2019t essential.</li><li><strong>Squint:</strong> Squint and note the two or three biggest shapes.</li></ul></div></details>' +
         (P.g4.collapse ? '<details class="seq ex-fold" data-t="3" hidden style="--d:0.5s"><summary>Want to see an example?</summary>' : '<div class="seq" data-t="4" hidden style="--d:0s">') + '<div class="example-card"><div class="ex-top"><p>' + P.g4.exampleTop + '</p></div><div class="ex-bottom"><p>' + P.g4.exampleBottom + '</p></div></div>' + (P.g4.collapse ? '</details>' : '</div>') +
         '</div>'
       ]
