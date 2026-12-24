@@ -44,8 +44,8 @@
     var c = P.g1c;
     if (!c) return '';
     return '<details class="note more seq" style="--d:0.5s"><summary>Want more to work with?</summary>' +
-      '<p>' + c.intro + '</p>' +
-      '<p class="ask">' + c.starters.map(function (q) { return '<span class="q">' + q + '</span>'; }).join('') + '</p>' +
+      '<div class="more-box"><p>' + c.intro + '</p>' +
+      '<p class="ask">' + c.starters.map(function (q) { return '<span class="q">' + q + '</span>'; }).join('') + '</p></div>' +
       '</details>';
   }
 

@@ -663,3 +663,7 @@ body::before, body::after { content: ""; position: fixed; inset: 0; pointer-even
 body::before { background-image: url("grain-dark.png"); mix-blend-mode: multiply; opacity: 0.1; }
 body::after { background-image: url("grain-light.png"); background-position: 170px 110px; mix-blend-mode: screen; opacity: 0.14; }
 
+
+/* "Want more to work with?": the opened text sits in a thin-line box, like the Stuck hint */
+.gate .note.more .more-box { margin-top: 0.6rem; padding: 0.75rem 1rem 1rem; border: 1px solid var(--muted); border-radius: 0.3rem; text-align: left; }
+.gate .note.more .more-box p:first-child { margin-top: 0; }
