@@ -243,7 +243,8 @@
   function gate3(P) {
     return {
       eyebrow: "Gate 3", name: "Picture the charge", time: "2 minutes",
-      topArt: GATE3_ART.replace('class="gate-art"', 'class="gate-art fixed-art pic-art"'),
+      // Gate 3 shows the charge zigzags from the intro (the framed-picture drawing, GATE3_ART, is kept above in case it comes back)
+      topArt: CHARGE_ART.replace('class="gate-art"', 'class="gate-art fixed-art pic-art"'),
       steps: [
         '<p>' + gate3h(P).p + '</p>' +
         (P.g3 && P.g3.note ? '<p>' + P.g3.note + '</p>' : '') +
