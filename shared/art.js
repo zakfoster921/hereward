@@ -38,8 +38,8 @@
 
   var QUADS = {
     blue:   { name: "Blue (universal, strong):",   text: "a bold image anyone can feel",                          label: "Blue: universal and strong" },
-    green:  { name: "Green (personal, strong):",   text: "a image that shares a story only you can tell",           label: "Green: personal and strong" },
-    orange: { name: "Orange (universal, quiet):",  text: "a quiet shared image like a communal rest", label: "Orange: universal and quiet" },
+    green:  { name: "Green (personal, strong):",   text: "an image that shares a story only you can tell",           label: "Green: personal and strong" },
+    orange: { name: "Orange (universal, quiet):",  text: "a subtle shared image like a communal rest", label: "Orange: universal and quiet" },
     pink:   { name: "Pink (personal, quiet):",     text: "a small, private image, close and soft",                label: "Pink: personal and quiet" }
   };
   var MATRIX = '<div class="matrix-wrap">' +
