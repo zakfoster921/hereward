@@ -552,9 +552,6 @@ body.aim-only .gate p.lead { font-size: 1.5rem; line-height: 1.3; margin-bottom:
 .center-screen { min-height: calc(100dvh - 12rem); display: flex; flex-direction: column; justify-content: center; }
 .center-screen .gate-art-wrap { margin-bottom: 0; }
 .center-screen .swap-stack { margin-top: 2.2rem; }
-.center-screen:has(.map-art) .swap-stack { opacity: 0; transition: opacity 0.5s ease; }
-.center-screen.half .swap-stack, .step.done .center-screen .swap-stack { opacity: 1; }
-@media (prefers-reduced-motion: reduce) { .center-screen:has(.map-art) .swap-stack { opacity: 1; } }
 
 
 /* "it slows us down" gets one highlighter stroke drawn left to right, word by word (so it carries on across a line break) */
