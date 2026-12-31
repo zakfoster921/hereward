@@ -687,3 +687,6 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 /* the closing scissors lie sideways now (blades pointing right), so they need more width than the old upright drawing */
 .gate.closing .gate-art.closing-art.scissors-art { width: 9rem; }
 .after-art .gate-art.closing-art.scissors-art { width: 10rem; }
+
+/* text inside tap-to-open boxes is italic */
+.gate .note.more .more-box, .gate .refine-box, .gate .ex-fold .example-card { font-style: italic; }
