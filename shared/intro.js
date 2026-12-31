@@ -53,15 +53,8 @@
 
         '<div class="gate-art-wrap"><img class="gate-art gate-logo" src="shared/gate-logo.png" alt="Two open gates"></div>' +
         '<h3>The four gates</h3>' +
-        '<div class="swap-stack">' +
-        '<p data-t="0" data-swap>To find your charge, every prompt takes you through the same <strong>four gates</strong>, with <strong>new questions</strong> each time.</p>' +
-        '<ol class="gate-list" data-t="1" data-swap hidden aria-label="The four gates">' +
-        '<li><span class="k">Gate 1</span>Uncover the charge</li>' +
-        '<li><span class="k">Gate 2</span>Deepen the charge</li>' +
-        '<li><span class="k">Gate 3</span>Picture the charge</li>' +
-        '<li><span class="k">Gate 4</span>Test the charge</li></ol>' +
-        '</div>' +
-        '<p class="seq" data-t="2" hidden style="--d:0.1s">Your charge will open up a little more at each one: a memory, a feeling, an image you can sew.</p>',
+        '<p>To find your charge, every prompt takes you through the same <strong>four gates</strong>, with <strong>new questions</strong> each time.</p>' +
+        '<p class="seq" data-t="1" hidden style="--d:0.1s">Your charge will open up a little more at each one: a memory, a feeling, an image you can sew.</p>',
 
         '<p class="verse verse-top left"><span class="w" style="--d:0.1s">Free-writing can be sloppy, raw, and incredibly <span class="hl hl-now" style="--hd:0s;--hu:0.5s">generative.</span></span></p>' +
         '<p class="seq tips-intro" data-t="1" hidden style="--d:0.1s">Here are a few ideas for getting the most out of it:</p>' +
