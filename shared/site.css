@@ -689,3 +689,7 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .gate .note.more .more-box, .gate .refine-box, .gate .ex-fold .example-card { font-style: italic; }
 /* everything inside a tap-to-open box is italic, including paragraphs that set their own style */
 .gate .note.more .more-box *, .gate .refine-box *, .gate .ex-fold .example-card * { font-style: italic !important; }
+/* older Safari (before 16.2) can't read color-mix, so give these a plain tint it does understand */
+@supports not (background: color-mix(in srgb, red 50%, blue)) {
+  .card-stack > .tip, .tips-card, .example-card .ex-top { background-color: var(--bg); background-image: linear-gradient(rgba(74, 73, 67, 0.15), rgba(74, 73, 67, 0.15)); }
+}
