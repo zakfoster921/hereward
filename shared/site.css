@@ -693,3 +693,18 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 @supports not (background: color-mix(in srgb, red 50%, blue)) {
   .card-stack > .tip, .tips-card, .example-card .ex-top { background-color: var(--bg); background-image: linear-gradient(rgba(74, 73, 67, 0.15), rgba(74, 73, 67, 0.15)); }
 }
+/* "Not feeling this one?" sheet */
+.alt-sheet { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 1000; background: rgba(31, 30, 29, 0); transition: background-color 0.3s ease; }
+.alt-sheet.open { background: rgba(31, 30, 29, 0.45); }
+.alt-sheet-panel { position: absolute; left: 0; right: 0; bottom: 0; height: 88%; max-width: 40rem; margin: 0 auto; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); border-radius: 16px 16px 0 0; transform: translateY(100%); transition: transform 0.35s cubic-bezier(.25,.8,.25,1); }
+.alt-sheet.open .alt-sheet-panel { transform: none; }
+.alt-sheet-bar { position: relative; flex: none; height: 3rem; }
+.alt-sheet-grip { position: absolute; top: 0.6rem; left: 50%; width: 2.6rem; height: 4px; margin-left: -1.3rem; border-radius: 2px; background: var(--line); }
+.alt-sheet-close { position: absolute; top: 0.25rem; right: 0.5rem; width: 2.75rem; height: 2.75rem; border: 0; background: none; color: var(--ink); font-size: 1.2rem; cursor: pointer; }
+.alt-sheet-scroll { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.alt-sheet .alts { padding-top: 0.25rem; text-align: left; }
+.alts .alt-done { display: block; margin: 0 0 1.4rem; }
+.alts .alt-body { margin-bottom: 1.1rem; padding-bottom: 0.2rem; }
+.alts .alt-body li:last-child { margin-bottom: 0; }
+.alts .alts-lead { margin: 0 0 1.5rem; color: var(--muted); text-wrap: pretty; }
+@media (prefers-reduced-motion: reduce) { .alt-sheet, .alt-sheet-panel { transition: none; } }

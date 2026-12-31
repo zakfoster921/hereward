@@ -324,3 +324,83 @@
     return [gate1(P), gate2(P), gate3(P), gate4(P), closing(P)];
   };
 })();
+
+// "Not feeling this one?" opens the other ideas in a sheet that slides up over the prompt, so nobody loses their place.
+// If the list can't be loaded, the link opens in a new tab as before.
+(function () {
+  var KEY = 'hereward-alternates-done', sheet = null, opener = null, wasOverflow = '';
+
+  function close() {
+    if (!sheet) return;
+    var s = sheet; sheet = null;
+    s.classList.remove('open');
+    document.documentElement.style.overflow = wasOverflow;
+    setTimeout(function () { s.parentNode.removeChild(s); }, 350);
+    if (opener) try { opener.focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function wireDone(root) {
+    var done = [];
+    try { done = JSON.parse(localStorage.getItem(KEY) || '[]') || []; } catch (e) {}
+    [].forEach.call(root.querySelectorAll('.alt'), function (d) {
+      var id = d.getAttribute('data-id'), box = d.querySelector('.alt-done input');
+      if (!box) return;
+      if (done.indexOf(id) > -1) { d.classList.add('is-done'); box.checked = true; }
+      box.addEventListener('change', function () {
+        var i = done.indexOf(id);
+        if (box.checked && i < 0) done.push(id);
+        if (!box.checked && i > -1) done.splice(i, 1);
+        d.classList.toggle('is-done', box.checked);
+        try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+      });
+    });
+  }
+
+  function open(main, link) {
+    opener = link;
+    sheet = document.createElement('div');
+    sheet.className = 'alt-sheet';
+    sheet.innerHTML = '<div class="alt-sheet-panel" role="dialog" aria-modal="true" aria-label="Other ideas for you">' +
+      '<div class="alt-sheet-bar"><span class="alt-sheet-grip"></span><button type="button" class="alt-sheet-close" aria-label="Close">\u2715</button></div>' +
+      '<div class="alt-sheet-scroll"></div></div>';
+    main.classList.add('alts');
+    sheet.querySelector('.alt-sheet-scroll').appendChild(main);
+    wireDone(main);
+    // taps and keys inside the sheet must not move the prompt underneath forward
+    ['click', 'pointerdown'].forEach(function (n) {
+      sheet.addEventListener(n, function (e) { e.stopPropagation(); });
+    });
+    sheet.addEventListener('click', function (e) {
+      if (e.target === sheet || e.target.closest('.alt-sheet-close')) close();
+    });
+    // swipe the top bar down to close
+    var bar = sheet.querySelector('.alt-sheet-bar'), startY = null;
+    bar.addEventListener('touchstart', function (e) { startY = e.touches[0].clientY; }, { passive: true });
+    bar.addEventListener('touchend', function (e) { if (startY !== null && e.changedTouches[0].clientY - startY > 50) close(); startY = null; });
+    document.body.appendChild(sheet);
+    wasOverflow = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = 'hidden';
+    void sheet.offsetWidth; // let the starting position paint so the slide shows
+    sheet.classList.add('open');
+    sheet.querySelector('.alt-sheet-close').focus({ preventScroll: true });
+  }
+
+  // keys pressed while the sheet is open stay with the sheet, wherever the focus is
+  window.addEventListener('keydown', function (e) {
+    if (!sheet) return;
+    e.stopPropagation();
+    if (e.key === 'Escape') close();
+  }, true);
+
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest && e.target.closest('a.swap-link');
+    if (!link || e.metaKey || e.ctrlKey || e.shiftKey || !window.fetch || !window.DOMParser) return;
+    e.preventDefault();
+    if (sheet) return;
+    fetch(link.href).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (html) {
+      var main = new DOMParser().parseFromString(html, 'text/html').querySelector('main.alts');
+      if (!main) throw new Error('no list');
+      if (!sheet) open(document.importNode(main, true), link);
+    }).catch(function () { window.location.href = link.href; });
+  }, true);
+})();
