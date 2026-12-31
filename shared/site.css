@@ -631,6 +631,12 @@ body.aim-only .gate p.lead { font-size: 1.5rem; line-height: 1.3; margin-bottom:
 /* Title-screen note: "Tap anywhere" on touch screens, "Click anywhere or press space" where there is a mouse and keyboard */
 .t-desk { display: none; }
 @media (hover: hover) and (pointer: fine) { .t-touch { display: none; } .t-desk { display: inline; } }
+/* two small pulses after the note has risen in, so the instruction gets noticed */
+#tap-note .t-touch, #tap-note .t-desk { animation: tappulse 0.8s ease-in-out 2.2s 2; }
+#tap-note .t-touch { display: inline-block; }
+@media (hover: hover) and (pointer: fine) { #tap-note .t-touch { display: none; } #tap-note .t-desk { display: inline-block; } }
+@keyframes tappulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { #tap-note .t-touch, #tap-note .t-desk { animation: none; } }
 
 /* Alternate prompts page */
 .alts { max-width: 34rem; margin: 0 auto; padding: 3.5rem 1.5rem 3rem; }
