@@ -687,3 +687,5 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 
 /* text inside tap-to-open boxes is italic */
 .gate .note.more .more-box, .gate .refine-box, .gate .ex-fold .example-card { font-style: italic; }
+/* everything inside a tap-to-open box is italic, including paragraphs that set their own style */
+.gate .note.more .more-box *, .gate .refine-box *, .gate .ex-fold .example-card * { font-style: italic !important; }
