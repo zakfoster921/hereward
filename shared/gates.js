@@ -267,7 +267,7 @@
   "This matrix shows how <strong>personal</strong> and how <strong>strong</strong> your image is. <strong>Tap a corner</strong> to see what each one means.",
   "Use this matrix to check how <strong>personal</strong> and how <strong>strong</strong> your image feels. <strong>Tap a corner</strong> to see how each one works.",
   "Here\u2019s a way to test your image: how <strong>personal</strong> is it, and how <strong>strong</strong>? <strong>Tap a corner</strong> to see what each corner means.",
-  "Your image sits somewhere on this matrix, between <strong>personal</strong> and universal and between <strong>strong</strong> and faint. <strong>Tap a corner</strong> to find out what each means.",
+  "Your image sits somewhere on this matrix, between <strong>personal</strong> and universal and between <strong>strong</strong> and quiet. <strong>Tap a corner</strong> to find out what each means.",
   "Let\u2019s see where your image lands. <strong>Tap a corner</strong> to learn what each part of the matrix means.",
   "Where does your image fall on the matrix?",
   "Check your image against the matrix."

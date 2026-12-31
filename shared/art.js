@@ -39,11 +39,11 @@
   var QUADS = {
     blue:   { name: "Blue (universal, strong):",   text: "a bold image anyone can feel",                          label: "Blue: universal and strong" },
     green:  { name: "Green (personal, strong):",   text: "a image that shares a story only you can tell",           label: "Green: personal and strong" },
-    orange: { name: "Orange (universal, faint):",  text: "a quiet shared image like a communal rest", label: "Orange: universal and faint" },
-    pink:   { name: "Pink (personal, faint):",     text: "a small, private image, close and soft",                label: "Pink: personal and faint" }
+    orange: { name: "Orange (universal, quiet):",  text: "a quiet shared image like a communal rest", label: "Orange: universal and quiet" },
+    pink:   { name: "Pink (personal, quiet):",     text: "a small, private image, close and soft",                label: "Pink: personal and quiet" }
   };
   var MATRIX = '<div class="matrix-wrap">' +
-    '<img class="matrix" src="' + ROOT + 'shared/matrix.png?v=b2f525e8" width="877" height="938" alt="Matrix. Universal to Personal from left to right, Faint to Strong from bottom to top. Four colored corners: blue, green, orange and pink.">' +
+    '<img class="matrix" src="' + ROOT + 'shared/matrix.png?v=b2f525e8" width="877" height="938" alt="Matrix. Universal to Personal from left to right, Quiet to Strong from bottom to top. Four colored corners: blue, green, orange and pink.">' +
     ['blue', 'green', 'orange', 'pink'].map(function (k) {
       return '<button type="button" class="quad quad-' + k + '" data-q="' + k + '" aria-pressed="false" aria-label="' + QUADS[k].label + '"><span class="quad-text" aria-hidden="true">' + QUADS[k].text.charAt(0).toUpperCase() + QUADS[k].text.slice(1) + '</span></button>';
     }).join('') + '</div>' +
