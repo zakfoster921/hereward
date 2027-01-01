@@ -309,7 +309,7 @@
       eyebrow: "All gates completed", name: "Time to sew!", closing: true, afterArt: (P.closing && P.closing.art && QA[P.closing.art]) || CLOSING_ART,
       steps: [
         '<p class="big">' + (P.closing && P.closing.line ? P.closing.line : 'Add your ' + P.subject + ' image to your quilt.') + '</p>' +
-        '<p class="closing-note">' + (P.closing && P.closing.note ? P.closing.note + ' ' : '') + (P.closing && P.closing.guide ? P.closing.guide : 'Enough thinking. Go cut something up, and take your charge with you.') + '</p>'
+        '<p class="closing-note">' + (P.closing && P.closing.note ? P.closing.note + '</p><p class="closing-note">' : '') + (P.closing && P.closing.guide ? P.closing.guide : 'Enough thinking. Go cut something up, and take your charge with you.') + '</p>'
       ]
     };
   }
