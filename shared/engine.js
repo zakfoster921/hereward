@@ -204,6 +204,9 @@
           } else if (!hide) { el.classList.remove("leaving"); el.hidden = false; }
           else if (!el.classList.contains("leaving")) { el.hidden = true; }
         });
+        // the example tree changes with its two lines: a kid in it, then fallen
+        var tree = st.querySelector(".tree-art");
+        if (tree) tree.setAttribute("data-tree", current ? Math.min(rt, 2) : show ? 2 : 0);
         if (current && rt === 0) { reserveSpace(st); fitArt(st); }
       });
       var go = ge.querySelector(".go");

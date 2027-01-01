@@ -721,3 +721,11 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .after-art .gate-art-wrap:has(.sc-line) { flex-direction: column; align-items: center; }
 .after-art .sc-line { display: block; width: 100%; }
 .gate-art.scissors-art { overflow: visible; }
+
+/* the example tree: a kid appears with the first line, the tree lies fallen with the second (no motion, just a swap) */
+.tree-art { overflow: visible; }
+.tree-art .kid, .tree-art .stump { visibility: hidden; }
+.tree-art[data-tree="1"] .kid { visibility: visible; transition: visibility 0s linear 0.4s; }
+.tree-art .tree { transition: transform 0s linear 0.4s; }
+.tree-art[data-tree="2"] .tree { transform: translate(130px, 735px) rotate(93deg) translate(-404px, -776px); }
+.tree-art[data-tree="2"] .stump { visibility: visible; transition: visibility 0s linear 0.4s; }
