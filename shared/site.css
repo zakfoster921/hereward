@@ -727,7 +727,8 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .tree-art .kid, .tree-art .stump { visibility: hidden; }
 .tree-art[data-tree="1"] .kid { visibility: visible; transition: visibility 0s linear 0.4s; }
 .tree-art .tree { transition: transform 0s linear 0.4s; }
-.tree-art[data-tree="2"] .tree { transform: translate(130px, 735px) rotate(93deg) translate(-404px, -776px); }
+.tree-art[data-tree="2"] .tree { transform: translate(455px, 736px) rotate(111deg) scale(0.72) translate(-401px, -683px); }
+.tree-art[data-tree="2"] .tree, .tree-art[data-tree="2"] .tree * { stroke-width: 14; }
 .tree-art[data-tree="2"] .stump { visibility: visible; transition: visibility 0s linear 0.4s; }
-.tree-art .kid { fill: #000; stroke: #000; stroke-width: 6; }
+.tree-art .kid { fill: currentColor; stroke: currentColor; stroke-width: 6; }
 .tree-art .kid-limb { fill: none; stroke-width: 18; }
