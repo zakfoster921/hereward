@@ -730,4 +730,5 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .tree-art[data-tree="2"] .tree { transform: translate(440px, 728px) rotate(104deg) translate(-401px, -683px); }
 .tree-art[data-tree="2"] .stump { visibility: visible; transition: visibility 0s linear 0.4s; }
 .tree-art .kid { fill: currentColor; stroke: currentColor; stroke-width: 6; }
-.tree-art .kid-limb { fill: none; stroke-width: 18; }
+.tree-art .kid-limb { fill: none; stroke-width: 13; }
+.tree-art .kid-hair { fill: none; stroke-width: 7; }
