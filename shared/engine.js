@@ -72,6 +72,8 @@
     var svg = st.querySelector(".gate-art:not(.fixed-art)"), mx = svg ? null : st.querySelector(".matrix-wrap");
     if ((!svg && !mx) || !st.offsetHeight) return;
     var wrap = svg ? svg.parentNode : mx, gate = st.closest(".gate");
+    // The pencil is long and flat, so its width comes straight from the stylesheet; fitting it made it open small, then jump
+    if (svg && svg.classList.contains("pencil-art")) return;
     var ratio = 1;
     if (svg) ratio = artRatio(svg);
     else { var im = mx.querySelector("img"); ratio = (im && +im.getAttribute("height")) ? +im.getAttribute("width") / +im.getAttribute("height") : 1; }
