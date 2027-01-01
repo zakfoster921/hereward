@@ -707,4 +707,5 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .alts .alt-body { margin-bottom: 1.1rem; padding-bottom: 0.2rem; }
 .alts .alt-body li:last-child { margin-bottom: 0; }
 .alts .alts-lead { margin: 0 0 1.5rem; color: var(--muted); text-wrap: pretty; }
+.alts::after { content: ""; display: block; width: 7rem; height: 7rem; margin: 2.5rem auto 0; background: url("gate-logo.png") center / contain no-repeat; }
 @media (prefers-reduced-motion: reduce) { .alt-sheet, .alt-sheet-panel { transition: none; } }
