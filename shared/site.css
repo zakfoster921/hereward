@@ -361,7 +361,6 @@ table.sense-chart { width: 100%; border-collapse: collapse; table-layout: fixed;
 /* Closing card: inverted so it reads as the end */
 .gate .big { font-family: var(--font-display); font-weight: 500; font-size: 1.4rem; line-height: 1.4; text-wrap: balance; }
 .gate.closing { background: var(--ink); color: var(--on-ink); padding-top: 1.75rem; }
-body:has(.gate.closing:not([hidden])) { padding-bottom: 32rem; }
 .gate.closing .eyebrow { color: var(--on-ink); opacity: 0.7; }
 .gate.closing .gate-art { color: var(--on-ink); opacity: 0.6; width: 6.5rem; }
 .after-art { display: none; }

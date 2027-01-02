@@ -245,6 +245,7 @@
       f.style.width = pct + "%";
     });
     fitTitle();
+    endHere();
   }
 
   // A slower, gentler scroll than the browser's own: eases in and out over about a second. The target is re-read every
@@ -356,6 +357,24 @@
     var r = document.createRange(); r.selectNodeContents(st);
     return r.getBoundingClientRect().bottom > window.innerHeight - 4;
   }
+
+  // The page ends at the current screen: swiping back up to reread works, but there is nothing ahead to swipe into.
+  // Done by sizing the spacer under the last screen, so the browser's own scrolling (momentum included) stops there.
+  var tail = document.querySelector(".tail");
+  function endHere() {
+    var g = gateEls[rg], st = g && g.querySelectorAll(".step")[rs - 1];
+    if (!tail || !st || flowEl.hidden || leaving || document.body.classList.contains("aim-only")) return;
+    var last = st;
+    if (rs === G[rg].steps.length && g.nextElementSibling && g.nextElementSibling.classList.contains("after-art") && g.nextElementSibling.offsetHeight) last = g.nextElementSibling;
+    // as far down as the screen's resting place, or further if it is taller than the window
+    var end = Math.max(targetTop(rs === 1 ? g : st), last.getBoundingClientRect().bottom + window.scrollY + 84 - window.innerHeight);
+    var top = tail.getBoundingClientRect().top + window.scrollY;
+    var under = document.documentElement.scrollHeight - top - tail.offsetHeight;
+    var h = Math.max(0, Math.ceil(end + window.innerHeight - top - under)) + "px";
+    if (tail.style.height !== h) tail.style.height = h;
+  }
+  if (window.ResizeObserver) new ResizeObserver(endHere).observe(cascade);
+  window.addEventListener("resize", endHere);
 
   function advance() {
     var g = G[rg];
