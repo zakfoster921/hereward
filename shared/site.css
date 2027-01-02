@@ -727,3 +727,6 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .tree-art[data-tree="2"] .stump { visibility: visible; transition: visibility 0s linear 0.4s; }
 .tree-art .kid { fill: currentColor; stroke: currentColor; stroke-width: 6; }
 .tree-art .kid-limb { fill: none; stroke-width: 15.5; }
+
+/* Warm paper all the way out: nothing white shows when a swipe runs past the end of the page */
+html { background: var(--bg); overscroll-behavior-y: none; }
